@@ -26,9 +26,9 @@ Columns: Transaction_ID, Date, Customer_ID, Gender, Age, Product_Category, Quant
 - Latest month growth: 27.98%
 
 ## Screenshots
-![Sales Overview](screenshots/sales-overview.png)
-![Customer Analysis](screenshots/customer-analysis.png)
-![Product Analysis](screenshots/product-analysis.png)
+![Sales Overview](screenshots/Screenshot%202026-10-13%20170406.png)
+![Customer Analysis](screenshots/Screenshot%202026-10-13%20170544.png)
+![Product Analysis](screenshots/Screenshot%202026-10-13%20170613.png)
 
 ## Tools
 Excel, MySQL, Power BI, DAX
